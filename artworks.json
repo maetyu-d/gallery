@@ -325,32 +325,6 @@
     "height": 3500
   },
   {
-    "id": "wfc-ca-colour-displacement-753323-8000x10000-1",
-    "title": "wfc-ca-colour-displacement-753323-8000x10000 (1)",
-    "date": "",
-    "description": "",
-    "alt": "TODO: Add descriptive alt text.",
-    "category": "",
-    "sourceFilename": "wfc-ca-colour-displacement-753323-8000x10000 (1).png",
-    "thumbnail": "images/thumbnails/wfc-ca-colour-displacement-753323-8000x10000-1.webp",
-    "image": "images/display/wfc-ca-colour-displacement-753323-8000x10000-1.webp",
-    "width": 2800,
-    "height": 3500
-  },
-  {
-    "id": "wfc-ca-colour-displacement-753323-8000x10000",
-    "title": "wfc-ca-colour-displacement-753323-8000x10000",
-    "date": "",
-    "description": "",
-    "alt": "TODO: Add descriptive alt text.",
-    "category": "",
-    "sourceFilename": "wfc-ca-colour-displacement-753323-8000x10000.png",
-    "thumbnail": "images/thumbnails/wfc-ca-colour-displacement-753323-8000x10000.webp",
-    "image": "images/display/wfc-ca-colour-displacement-753323-8000x10000.webp",
-    "width": 2800,
-    "height": 3500
-  },
-  {
     "id": "wfc-ca-colour-displacement-846903-8000x10000",
     "title": "wfc-ca-colour-displacement-846903-8000x10000",
     "date": "",
@@ -478,6 +452,45 @@
     "thumbnail": "images/thumbnails/triangle-glyph-network-12000x12000-triarea541353-3834586466.webp",
     "image": "images/display/triangle-glyph-network-12000x12000-triarea541353-3834586466.webp",
     "width": 3500,
+    "height": 3500
+  },
+  {
+    "id": "bubble-chamber-48309614-8000x12000",
+    "title": "bubble-chamber_48309614_8000x12000",
+    "date": "",
+    "description": "",
+    "alt": "TODO: Add descriptive alt text.",
+    "category": "",
+    "sourceFilename": "bubble-chamber_48309614_8000x12000.png",
+    "thumbnail": "images/thumbnails/bubble-chamber-48309614-8000x12000.webp",
+    "image": "images/display/bubble-chamber-48309614-8000x12000.webp",
+    "width": 2333,
+    "height": 3500
+  },
+  {
+    "id": "bubble-chamber-52203336-8000x12000",
+    "title": "bubble-chamber_52203336_8000x12000",
+    "date": "",
+    "description": "",
+    "alt": "TODO: Add descriptive alt text.",
+    "category": "",
+    "sourceFilename": "bubble-chamber_52203336_8000x12000.png",
+    "thumbnail": "images/thumbnails/bubble-chamber-52203336-8000x12000.webp",
+    "image": "images/display/bubble-chamber-52203336-8000x12000.webp",
+    "width": 2333,
+    "height": 3500
+  },
+  {
+    "id": "bubble-chamber-77631878-8000x12000",
+    "title": "bubble-chamber_77631878_8000x12000",
+    "date": "",
+    "description": "",
+    "alt": "TODO: Add descriptive alt text.",
+    "category": "",
+    "sourceFilename": "bubble-chamber_77631878_8000x12000.png",
+    "thumbnail": "images/thumbnails/bubble-chamber-77631878-8000x12000.webp",
+    "image": "images/display/bubble-chamber-77631878-8000x12000.webp",
+    "width": 2333,
     "height": 3500
   }
 ]
