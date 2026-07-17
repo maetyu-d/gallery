@@ -10,7 +10,7 @@ main { padding: clamp(1rem, 3vw, 3.5rem); }
 .gallery { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr)); gap: clamp(.7rem, 1.5vw, 1.5rem); }
 .artwork { min-width: 0; }
 .artwork-button { display: block; width: 100%; padding: 0; border: 0; background: #e6e6e3; cursor: pointer; text-align: left; }
-.artwork-button img { display: block; width: 100%; aspect-ratio: 1 / 1; object-fit: cover; background: #e0e0dd; transition: opacity .16s ease; }
+.artwork-button img { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; background: #e0e0dd; transition: opacity .16s ease; }
 .artwork-button:hover img { opacity: .88; }
 .artwork-caption { padding-top: .55rem; font-size: .78rem; line-height: 1.35; color: #4c4c49; }
 .artwork-caption strong { display: block; color: #222; font-weight: 500; }
