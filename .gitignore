@@ -1,0 +1,15 @@
+# Source/master artwork files stay local. Put them in originals/ for future imports.
+originals/
+*.png
+*.jpg
+*.jpeg
+*.webp
+!images/display/
+!images/display/*.webp
+!images/thumbnails/
+!images/thumbnails/*.webp
+
+# Local Python files
+.venv/
+__pycache__/
+.DS_Store
