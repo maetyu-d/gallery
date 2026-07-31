@@ -39,19 +39,6 @@
     "height": 3500
   },
   {
-    "id": "cellular-wfc-orthogonal-curved-corners",
-    "title": "cellular-wfc-orthogonal-curved-corners",
-    "date": "",
-    "description": "",
-    "alt": "TODO: Add descriptive alt text.",
-    "category": "",
-    "sourceFilename": "cellular-wfc-orthogonal-curved-corners.png",
-    "thumbnail": "images/thumbnails/cellular-wfc-orthogonal-curved-corners.webp",
-    "image": "images/display/cellular-wfc-orthogonal-curved-corners.webp",
-    "width": 1411,
-    "height": 1411
-  },
-  {
     "id": "electromagnetic-field-monochrome-print-12000x6150-04826082",
     "title": "electromagnetic-field-monochrome-print-12000x6150-04826082",
     "date": "",
@@ -167,6 +154,19 @@
     "image": "images/display/rule-plan-passage-12000x12000-2.webp",
     "width": 3500,
     "height": 3500
+  },
+  {
+    "id": "cellular-wfc-orthogonal-curved-corners",
+    "title": "cellular-wfc-orthogonal-curved-corners",
+    "date": "",
+    "description": "",
+    "alt": "TODO: Add descriptive alt text.",
+    "category": "",
+    "sourceFilename": "cellular-wfc-orthogonal-curved-corners.png",
+    "thumbnail": "images/thumbnails/cellular-wfc-orthogonal-curved-corners.webp",
+    "image": "images/display/cellular-wfc-orthogonal-curved-corners.webp",
+    "width": 1411,
+    "height": 1411
   },
   {
     "id": "hybrid-lewitt-architecture-dungeon-12000x12000-1",
