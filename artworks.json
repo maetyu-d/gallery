@@ -143,19 +143,6 @@
     "height": 3500
   },
   {
-    "id": "rule-plan-passage-12000x12000-2",
-    "title": "rule-plan-passage-12000x12000 (2)",
-    "date": "",
-    "description": "",
-    "alt": "TODO: Add descriptive alt text.",
-    "category": "",
-    "sourceFilename": "rule-plan-passage-12000x12000 (2).png",
-    "thumbnail": "images/thumbnails/rule-plan-passage-12000x12000-2.webp",
-    "image": "images/display/rule-plan-passage-12000x12000-2.webp",
-    "width": 3500,
-    "height": 3500
-  },
-  {
     "id": "field-bodies-seed-907973595-10000px",
     "title": "field-bodies_seed-907973595_10000px",
     "date": "",
@@ -165,6 +152,19 @@
     "sourceFilename": "field-bodies_seed-907973595_10000px.png",
     "thumbnail": "images/thumbnails/field-bodies-seed-907973595-10000px.webp",
     "image": "images/display/field-bodies-seed-907973595-10000px.webp",
+    "width": 3500,
+    "height": 3500
+  },
+  {
+    "id": "rule-plan-passage-12000x12000-2",
+    "title": "rule-plan-passage-12000x12000 (2)",
+    "date": "",
+    "description": "",
+    "alt": "TODO: Add descriptive alt text.",
+    "category": "",
+    "sourceFilename": "rule-plan-passage-12000x12000 (2).png",
+    "thumbnail": "images/thumbnails/rule-plan-passage-12000x12000-2.webp",
+    "image": "images/display/rule-plan-passage-12000x12000-2.webp",
     "width": 3500,
     "height": 3500
   },
