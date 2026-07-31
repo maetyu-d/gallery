@@ -46,5 +46,5 @@
   dialog.addEventListener('touchstart', (event) => { touchStartX = event.changedTouches[0].screenX; }, { passive: true });
   dialog.addEventListener('touchend', (event) => { const delta = event.changedTouches[0].screenX - touchStartX; if (Math.abs(delta) > 45) show(active + (delta < 0 ? 1 : -1)); }, { passive: true });
   window.addEventListener('hashchange', () => { const index = artworks.findIndex((work) => work.id === hashId()); if (index >= 0) show(index, false); else if (dialog.open) hide(false); });
-  fetch('artworks.json').then((response) => { if (!response.ok) throw new Error(response.status); return response.json(); }).then((data) => { artworks = data; render(); const index = artworks.findIndex((work) => work.id === hashId()); if (index >= 0) show(index, false); }).catch(() => { gallery.innerHTML = '<p class="notice">The artworks could not be loaded. Please try again later.</p>'; });
+  fetch('artworks.json', { cache: 'no-store' }).then((response) => { if (!response.ok) throw new Error(response.status); return response.json(); }).then((data) => { artworks = data; render(); const index = artworks.findIndex((work) => work.id === hashId()); if (index >= 0) show(index, false); }).catch(() => { gallery.innerHTML = '<p class="notice">The artworks could not be loaded. Please try again later.</p>'; });
 })();
