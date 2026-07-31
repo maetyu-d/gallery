@@ -492,5 +492,31 @@
     "image": "images/display/bubble-chamber-71348594-8000x10000.webp",
     "width": 2800,
     "height": 3500
+  },
+  {
+    "id": "recursive-3d-growth-284731-12000x10000-2",
+    "title": "recursive-3d-growth-284731-12000x10000 (2)",
+    "date": "",
+    "description": "",
+    "alt": "TODO: Add descriptive alt text.",
+    "category": "",
+    "sourceFilename": "recursive-3d-growth-284731-12000x10000 (2).png",
+    "thumbnail": "images/thumbnails/recursive-3d-growth-284731-12000x10000-2.webp",
+    "image": "images/display/recursive-3d-growth-284731-12000x10000-2.webp",
+    "width": 3500,
+    "height": 2916
+  },
+  {
+    "id": "recursive-3d-growth-284731-12000x10000",
+    "title": "recursive-3d-growth-284731-12000x10000",
+    "date": "",
+    "description": "",
+    "alt": "TODO: Add descriptive alt text.",
+    "category": "",
+    "sourceFilename": "recursive-3d-growth-284731-12000x10000.png",
+    "thumbnail": "images/thumbnails/recursive-3d-growth-284731-12000x10000.webp",
+    "image": "images/display/recursive-3d-growth-284731-12000x10000.webp",
+    "width": 3500,
+    "height": 2916
   }
 ]
