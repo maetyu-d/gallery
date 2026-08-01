@@ -518,5 +518,70 @@
     "image": "images/display/recursive-3d-growth-284731-12000x10000.webp",
     "width": 3500,
     "height": 2916
+  },
+  {
+    "id": "context-study-furniture-747090409",
+    "title": "context-study-furniture-747090409",
+    "date": "",
+    "description": "",
+    "alt": "TODO: Add descriptive alt text.",
+    "category": "",
+    "sourceFilename": "context-study-furniture-747090409.png",
+    "thumbnail": "images/thumbnails/context-study-furniture-747090409.webp",
+    "image": "images/display/context-study-furniture-747090409.webp",
+    "width": 960,
+    "height": 640
+  },
+  {
+    "id": "context-study-city-2494166082",
+    "title": "context-study-city-2494166082",
+    "date": "",
+    "description": "",
+    "alt": "TODO: Add descriptive alt text.",
+    "category": "",
+    "sourceFilename": "context-study-city-2494166082.png",
+    "thumbnail": "images/thumbnails/context-study-city-2494166082.webp",
+    "image": "images/display/context-study-city-2494166082.webp",
+    "width": 3200,
+    "height": 2000
+  },
+  {
+    "id": "context-study-town-2494166082",
+    "title": "context-study-town-2494166082",
+    "date": "",
+    "description": "",
+    "alt": "TODO: Add descriptive alt text.",
+    "category": "",
+    "sourceFilename": "context-study-town-2494166082.png",
+    "thumbnail": "images/thumbnails/context-study-town-2494166082.webp",
+    "image": "images/display/context-study-town-2494166082.webp",
+    "width": 3200,
+    "height": 2000
+  },
+  {
+    "id": "context-study-housing-block-2494166082",
+    "title": "context-study-housing-block-2494166082",
+    "date": "",
+    "description": "",
+    "alt": "TODO: Add descriptive alt text.",
+    "category": "",
+    "sourceFilename": "context-study-housing-block-2494166082.png",
+    "thumbnail": "images/thumbnails/context-study-housing-block-2494166082.webp",
+    "image": "images/display/context-study-housing-block-2494166082.webp",
+    "width": 3200,
+    "height": 2000
+  },
+  {
+    "id": "context-study-room-interior-2494166082",
+    "title": "context-study-room-interior-2494166082",
+    "date": "",
+    "description": "",
+    "alt": "TODO: Add descriptive alt text.",
+    "category": "",
+    "sourceFilename": "context-study-room-interior-2494166082.png",
+    "thumbnail": "images/thumbnails/context-study-room-interior-2494166082.webp",
+    "image": "images/display/context-study-room-interior-2494166082.webp",
+    "width": 3200,
+    "height": 2000
   }
 ]
