@@ -533,6 +533,19 @@
     "height": 640
   },
   {
+    "id": "context-study-room-interior-2494166082",
+    "title": "context-study-room-interior-2494166082",
+    "date": "",
+    "description": "",
+    "alt": "TODO: Add descriptive alt text.",
+    "category": "",
+    "sourceFilename": "context-study-room-interior-2494166082.png",
+    "thumbnail": "images/thumbnails/context-study-room-interior-2494166082.webp",
+    "image": "images/display/context-study-room-interior-2494166082.webp",
+    "width": 3200,
+    "height": 2000
+  },
+  {
     "id": "context-study-city-2494166082",
     "title": "context-study-city-2494166082",
     "date": "",
@@ -571,17 +584,5 @@
     "width": 3200,
     "height": 2000
   },
-  {
-    "id": "context-study-room-interior-2494166082",
-    "title": "context-study-room-interior-2494166082",
-    "date": "",
-    "description": "",
-    "alt": "TODO: Add descriptive alt text.",
-    "category": "",
-    "sourceFilename": "context-study-room-interior-2494166082.png",
-    "thumbnail": "images/thumbnails/context-study-room-interior-2494166082.webp",
-    "image": "images/display/context-study-room-interior-2494166082.webp",
-    "width": 3200,
-    "height": 2000
   }
 ]
